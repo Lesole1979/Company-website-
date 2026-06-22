@@ -1,0 +1,8 @@
+{
+  "name": "Lesole Web Design Portfolio",
+  "description": "Professional web design services for Botswana businesses by Lesole.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
